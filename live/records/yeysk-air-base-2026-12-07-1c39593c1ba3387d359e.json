@@ -1,0 +1,350 @@
+{
+  "schema_version": 1,
+  "analysis_version": "0.1.0",
+  "analysis_key": "1c39593c1ba3387d359e",
+  "requested_sensors": [
+    "optical"
+  ],
+  "radar_diagnostics_requested": false,
+  "review_previews_requested": false,
+  "imagery_diagnostics_requested": false,
+  "optical_review_stretch_requested": false,
+  "site": {
+    "id": "yeysk-air-base",
+    "name": "yeysk air base",
+    "latitude": 46.681479,
+    "longitude": 38.217316,
+    "size_m": 4000,
+    "category": "airbase"
+  },
+  "grid": {
+    "crs": "EPSG:32637",
+    "transform": [
+      10,
+      0,
+      438140,
+      0,
+      -10,
+      5172070
+    ],
+    "bounds": [
+      438140,
+      5168070,
+      442140,
+      5172070
+    ],
+    "cells": 160000
+  },
+  "windows": {
+    "baseline_start": "2026-11-02",
+    "baseline_end": "2026-11-30",
+    "target_start": "2026-11-30",
+    "target_end": "2026-12-07"
+  },
+  "mode": "live",
+  "generated_at": "2026-12-07T20:07:54.827886+00:00",
+  "settings": {
+    "analysis_version": "0.1.0",
+    "earth_engine_project": "baseviewer-511722",
+    "optical_threshold": 0.1,
+    "radar_threshold_db": 3.0,
+    "cloud_score_min": 0.6,
+    "min_baseline_observations": 2,
+    "min_valid_coverage": 0.7,
+    "min_patch_pixels": 9,
+    "radar_speckle_radius_m": 10,
+    "radar_min_db": -35,
+    "radar_min_angle": 31,
+    "radar_max_angle": 45,
+    "terrain_max_slope_deg": 15,
+    "dem_collection": "COPERNICUS/DEM/GLO30_2024_1",
+    "max_sites": 20,
+    "max_images_per_sensor": 300,
+    "request_attempts": 3,
+    "preview_pixels": 400
+  },
+  "elapsed_seconds": 11.759,
+  "comparisons": [
+    {
+      "id": "38da70a03748efde2edf5b78",
+      "sensor": "optical",
+      "acquisition_date": "2026-12-02",
+      "acquisition_times": [
+        "2026-12-02T08:27:17.703000+00:00"
+      ],
+      "source_ids": [
+        "20261202T082231_20261202T082227_T37TDM"
+      ],
+      "baseline_source_ids": [
+        "20261102T082551_20261102T082548_T37TDM",
+        "20261103T083111_20261103T083113_T37TDM",
+        "20261103T083111_20261103T083659_T37TDM",
+        "20261105T082129_20261105T082407_T37TDM",
+        "20261105T083041_20261105T083040_T37TDM",
+        "20261108T083049_20261108T083052_T37TDM",
+        "20261110T082151_20261110T082147_T37TDM",
+        "20261112T082111_20261112T082112_T37TDM",
+        "20261113T083211_20261113T083208_T37TDM",
+        "20261115T082119_20261115T082121_T37TDM",
+        "20261115T083521_20261115T083635_T37TDM",
+        "20261118T083139_20261118T083140_T37TDM",
+        "20261120T082241_20261120T082340_T37TDM",
+        "20261122T082551_20261122T082547_T37TDM",
+        "20261123T083251_20261123T083253_T37TDM",
+        "20261125T082209_20261125T082214_T37TDM",
+        "20261125T083211_20261125T083210_T37TDM",
+        "20261128T083219_20261128T083217_T37TDM"
+      ],
+      "baseline_acquisition_dates": [
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-05",
+        "2026-11-08",
+        "2026-11-10",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-15",
+        "2026-11-18",
+        "2026-11-20",
+        "2026-11-22",
+        "2026-11-23",
+        "2026-11-25",
+        "2026-11-28"
+      ],
+      "baseline_observations": 14,
+      "radar_group": null,
+      "status": "insufficient_data",
+      "valid_coverage": 0.0301125,
+      "changed_area_m2": 0.0,
+      "cloud_screening": "SCL and Cloud Score+",
+      "reason": "Common valid coverage is below the configured minimum"
+    },
+    {
+      "id": "b811a929824960eb40245f36",
+      "sensor": "optical",
+      "acquisition_date": "2026-12-05",
+      "acquisition_times": [
+        "2026-12-05T08:37:13.491000+00:00"
+      ],
+      "source_ids": [
+        "20261205T083511_20261205T083630_T37TDM"
+      ],
+      "baseline_source_ids": [
+        "20261102T082551_20261102T082548_T37TDM",
+        "20261103T083111_20261103T083113_T37TDM",
+        "20261103T083111_20261103T083659_T37TDM",
+        "20261105T082129_20261105T082407_T37TDM",
+        "20261105T083041_20261105T083040_T37TDM",
+        "20261108T083049_20261108T083052_T37TDM",
+        "20261110T082151_20261110T082147_T37TDM",
+        "20261112T082111_20261112T082112_T37TDM",
+        "20261113T083211_20261113T083208_T37TDM",
+        "20261115T082119_20261115T082121_T37TDM",
+        "20261115T083521_20261115T083635_T37TDM",
+        "20261118T083139_20261118T083140_T37TDM",
+        "20261120T082241_20261120T082340_T37TDM",
+        "20261122T082551_20261122T082547_T37TDM",
+        "20261123T083251_20261123T083253_T37TDM",
+        "20261125T082209_20261125T082214_T37TDM",
+        "20261125T083211_20261125T083210_T37TDM",
+        "20261128T083219_20261128T083217_T37TDM"
+      ],
+      "baseline_acquisition_dates": [
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-05",
+        "2026-11-08",
+        "2026-11-10",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-15",
+        "2026-11-18",
+        "2026-11-20",
+        "2026-11-22",
+        "2026-11-23",
+        "2026-11-25",
+        "2026-11-28"
+      ],
+      "baseline_observations": 14,
+      "radar_group": null,
+      "status": "insufficient_data",
+      "valid_coverage": 0.0,
+      "changed_area_m2": 0.0,
+      "cloud_screening": "SCL and Cloud Score+",
+      "reason": "Common valid coverage is below the configured minimum"
+    },
+    {
+      "id": "37edf56bf08ecb848fd158c6",
+      "sensor": "optical",
+      "acquisition_date": "2026-12-05",
+      "acquisition_times": [
+        "2026-12-05T08:27:16.605000+00:00"
+      ],
+      "source_ids": [
+        "20261205T082229_20261205T082518_T37TDM"
+      ],
+      "baseline_source_ids": [
+        "20261102T082551_20261102T082548_T37TDM",
+        "20261103T083111_20261103T083113_T37TDM",
+        "20261103T083111_20261103T083659_T37TDM",
+        "20261105T082129_20261105T082407_T37TDM",
+        "20261105T083041_20261105T083040_T37TDM",
+        "20261108T083049_20261108T083052_T37TDM",
+        "20261110T082151_20261110T082147_T37TDM",
+        "20261112T082111_20261112T082112_T37TDM",
+        "20261113T083211_20261113T083208_T37TDM",
+        "20261115T082119_20261115T082121_T37TDM",
+        "20261115T083521_20261115T083635_T37TDM",
+        "20261118T083139_20261118T083140_T37TDM",
+        "20261120T082241_20261120T082340_T37TDM",
+        "20261122T082551_20261122T082547_T37TDM",
+        "20261123T083251_20261123T083253_T37TDM",
+        "20261125T082209_20261125T082214_T37TDM",
+        "20261125T083211_20261125T083210_T37TDM",
+        "20261128T083219_20261128T083217_T37TDM"
+      ],
+      "baseline_acquisition_dates": [
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-05",
+        "2026-11-08",
+        "2026-11-10",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-15",
+        "2026-11-18",
+        "2026-11-20",
+        "2026-11-22",
+        "2026-11-23",
+        "2026-11-25",
+        "2026-11-28"
+      ],
+      "baseline_observations": 14,
+      "radar_group": null,
+      "status": "insufficient_data",
+      "valid_coverage": 0.0,
+      "changed_area_m2": 0.0,
+      "cloud_screening": "SCL and Cloud Score+",
+      "reason": "Common valid coverage is below the configured minimum"
+    },
+    {
+      "id": "67e3db52f52be3992dc02a47",
+      "sensor": "optical",
+      "acquisition_date": "2026-11-30",
+      "acquisition_times": [
+        "2026-11-30T08:27:13.326000+00:00"
+      ],
+      "source_ids": [
+        "20261130T082311_20261130T082401_T37TDM"
+      ],
+      "baseline_source_ids": [
+        "20261102T082551_20261102T082548_T37TDM",
+        "20261103T083111_20261103T083113_T37TDM",
+        "20261103T083111_20261103T083659_T37TDM",
+        "20261105T082129_20261105T082407_T37TDM",
+        "20261105T083041_20261105T083040_T37TDM",
+        "20261108T083049_20261108T083052_T37TDM",
+        "20261110T082151_20261110T082147_T37TDM",
+        "20261112T082111_20261112T082112_T37TDM",
+        "20261113T083211_20261113T083208_T37TDM",
+        "20261115T082119_20261115T082121_T37TDM",
+        "20261115T083521_20261115T083635_T37TDM",
+        "20261118T083139_20261118T083140_T37TDM",
+        "20261120T082241_20261120T082340_T37TDM",
+        "20261122T082551_20261122T082547_T37TDM",
+        "20261123T083251_20261123T083253_T37TDM",
+        "20261125T082209_20261125T082214_T37TDM",
+        "20261125T083211_20261125T083210_T37TDM",
+        "20261128T083219_20261128T083217_T37TDM"
+      ],
+      "baseline_acquisition_dates": [
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-05",
+        "2026-11-08",
+        "2026-11-10",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-15",
+        "2026-11-18",
+        "2026-11-20",
+        "2026-11-22",
+        "2026-11-23",
+        "2026-11-25",
+        "2026-11-28"
+      ],
+      "baseline_observations": 14,
+      "radar_group": null,
+      "status": "insufficient_data",
+      "valid_coverage": 0.0,
+      "changed_area_m2": 0.0,
+      "cloud_screening": "SCL and Cloud Score+",
+      "reason": "Common valid coverage is below the configured minimum"
+    },
+    {
+      "id": "96285dedd1e50fd9b813862b",
+      "sensor": "optical",
+      "acquisition_date": "2026-12-03",
+      "acquisition_times": [
+        "2026-12-03T08:37:09.723000+00:00"
+      ],
+      "source_ids": [
+        "20261203T083321_20261203T083526_T37TDM"
+      ],
+      "baseline_source_ids": [
+        "20261102T082551_20261102T082548_T37TDM",
+        "20261103T083111_20261103T083113_T37TDM",
+        "20261103T083111_20261103T083659_T37TDM",
+        "20261105T082129_20261105T082407_T37TDM",
+        "20261105T083041_20261105T083040_T37TDM",
+        "20261108T083049_20261108T083052_T37TDM",
+        "20261110T082151_20261110T082147_T37TDM",
+        "20261112T082111_20261112T082112_T37TDM",
+        "20261113T083211_20261113T083208_T37TDM",
+        "20261115T082119_20261115T082121_T37TDM",
+        "20261115T083521_20261115T083635_T37TDM",
+        "20261118T083139_20261118T083140_T37TDM",
+        "20261120T082241_20261120T082340_T37TDM",
+        "20261122T082551_20261122T082547_T37TDM",
+        "20261123T083251_20261123T083253_T37TDM",
+        "20261125T082209_20261125T082214_T37TDM",
+        "20261125T083211_20261125T083210_T37TDM",
+        "20261128T083219_20261128T083217_T37TDM"
+      ],
+      "baseline_acquisition_dates": [
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-05",
+        "2026-11-08",
+        "2026-11-10",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-15",
+        "2026-11-18",
+        "2026-11-20",
+        "2026-11-22",
+        "2026-11-23",
+        "2026-11-25",
+        "2026-11-28"
+      ],
+      "baseline_observations": 14,
+      "radar_group": null,
+      "status": "insufficient_data",
+      "valid_coverage": 0.02335,
+      "changed_area_m2": 0.0,
+      "cloud_screening": "SCL and Cloud Score+",
+      "reason": "Common valid coverage is below the configured minimum"
+    }
+  ],
+  "errors": [],
+  "changed_area": {
+    "optical_m2": null,
+    "radar_m2": null,
+    "overlap_m2": null
+  },
+  "newest_observation": "2026-12-05T08:37:13.491000+00:00",
+  "workload_tag": "sentinel-1c39593c1ba3387d359e",
+  "status": "insufficient_data",
+  "usable_sensors": [],
+  "has_errors": false
+}
